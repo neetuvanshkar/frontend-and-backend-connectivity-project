@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-blue-500" >
+    <center>
+    <form method="POST" action="/submit/" 
+      class="w-80 h-80 bg-white p-8 rounded-2xl shadow-lg mb-4">
+      <h2 class="text-xl font-bold mb-4">Please Fill The Form...</h2>
+    
+    {% csrf_token %}
+
+    <input type="text" name="name" 
+           class="w-full mb-3 p-2 border rounded"
+           placeholder="Name">
+
+    <input type="email" name="email" 
+           class="w-full mb-3 p-2 border rounded"
+           placeholder="Email">
+
+    <button class="w-full bg-blue-500 text-white p-2 rounded">
+        Submit
+    </button>
+
+</form>
+<center>
+
+   
+        
+    
+</body>
+
+</html>
